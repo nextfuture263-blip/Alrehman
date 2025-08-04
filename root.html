@@ -1,0 +1,100 @@
+:root {
+  --main-color: #4a90e2;
+  --bg-color: #f0f4f8;
+  --form-bg: #ffffff;
+  --text-color: #222;
+  --border-radius: 10px;
+  --field-spacing: 1.8rem;
+  --input-padding: 1rem;
+}
+
+body {
+  background-color: var(--bg-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.form-wrapper {
+  background-color: var(--form-bg);
+  padding: 3rem 4rem;
+  border-radius: var(--border-radius);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 900px;
+}
+
+.registration-form h1 {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  color: var(--main-color);
+  font-size: 2.5rem;
+}
+
+.form-group {
+  margin-bottom: var(--field-spacing);
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-size: 1.1rem;
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+input[type="date"],
+textarea {
+  width: 100%;
+  padding: var(--input-padding);
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.gender-options {
+  display: flex;
+  gap: 2rem;
+  padding-top: 0.5rem;
+}
+
+.gender-options label {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.signature-row {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+button {
+  margin-top: 2rem;
+  width: 100%;
+  padding: 1rem;
+  background-color: var(--main-color);
+  border: none;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #357abd;
+}
